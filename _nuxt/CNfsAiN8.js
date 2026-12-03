@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./08_Yrt0V.js";import{C as n,E as r,N as i,v as a}from"#entry";var o=n({__name:`merge-pdf`,setup(n){let o=e(`merge`);return(e,n)=>(r(),a(t,{tool:i(o)},null,8,[`tool`]))}});export{o as default};
