@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e}from"./B9fnowM0.js";import{D as t,I as n,b as r,g as i}from"#entry";import{t as a}from"./BPOYgx45.js";import{t as o}from"./jPf_EtjS.js";var s=r({__name:`comprimir-pdf`,setup(r){let s=o.find(e=>e.id===`compress`);return e({title:s.title,description:s.description+` Procesamiento local, sin subir documentos.`}),(e,r)=>(t(),i(a,{tool:n(s)},null,8,[`tool`]))}});export{s as default};

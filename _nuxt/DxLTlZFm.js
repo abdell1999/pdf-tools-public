@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=[{id:`compress`,page:`compress-pdf`,icon:`↘`,multiple:!1,slugs:{es:`comprimir-pdf`,en:`compress-pdf`}},{id:`merge`,page:`merge-pdf`,icon:`⊞`,multiple:!0,slugs:{es:`unir-pdf`,en:`merge-pdf`}},{id:`extract`,page:`extract-pages`,icon:`✂`,multiple:!1,slugs:{es:`extraer-paginas`,en:`extract-pages`}},{id:`inspect`,page:`inspect-pdf`,icon:`◎`,multiple:!1,slugs:{es:`inspeccionar-pdf`,en:`inspect-pdf`}}];export{e as t};
