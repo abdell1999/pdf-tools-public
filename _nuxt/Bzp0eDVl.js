@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,t}from"./Bdef2Ij3.js";import{g as n,j as r,w as i,x as a}from"#entry";var o=a({__name:`merge-pdf`,setup(a){let o=e(`merge`);return(e,a)=>(i(),n(t,{tool:r(o)},null,8,[`tool`]))}});export{o as default};

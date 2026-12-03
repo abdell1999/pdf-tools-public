@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./6mY_qbbO.js";import{g as n,j as r,w as i,x as a}from"#entry";var o=a({__name:`inspect-pdf`,setup(a){let o=e(`inspect`);return(e,a)=>(i(),n(t,{tool:r(o)},null,8,[`tool`]))}});export{o as default};
