@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./CFXdrXtd.js";import{C as n,E as r,N as i,v as a}from"#entry";var o=n({__name:`compress-pdf`,setup(n){let o=e(`compress`);return(e,n)=>(r(),a(t,{tool:i(o)},null,8,[`tool`]))}});export{o as default};
