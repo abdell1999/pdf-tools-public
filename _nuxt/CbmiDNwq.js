@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./t8wSJloQ.js";import{C as n,D as r,P as i,v as a}from"#entry";var o=n({__name:`extract-pages`,setup(n){let o=e(`extract`);return(e,n)=>(r(),a(t,{tool:i(o)},null,8,[`tool`]))}});export{o as default};
