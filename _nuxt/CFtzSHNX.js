@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{a as e,f as t,s as n}from"#entry";function r(r,i){let{t:a}=e(),o=t().public.siteUrl;n({title:r,description:i,ogTitle:r,ogDescription:i,ogType:`website`,ogSiteName:()=>a(`meta.siteName`),ogImage:`${o}/og-image.png`,ogImageWidth:1200,ogImageHeight:630,ogImageAlt:()=>a(`meta.ogImageAlt`),twitterCard:`summary_large_image`})}export{r as t};
