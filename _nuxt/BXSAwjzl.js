@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./CXshVS0r.js";import{F as n,O as r,w as i,y as a}from"#entry";var o=i({__name:`extract-pages`,setup(i){let o=e(`extract`);return(e,i)=>(r(),a(t,{tool:n(o)},null,8,[`tool`]))}});export{o as default};
