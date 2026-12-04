@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./M8X4KmIv.js";import{M as n,T as r,g as i,x as a}from"#entry";var o=a({__name:`compress-pdf`,setup(a){let o=e(`compress`);return(e,a)=>(r(),i(t,{tool:n(o)},null,8,[`tool`]))}});export{o as default};
