@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,t}from"./BX59pbtW.js";import{L as n,O as r,w as i,y as a}from"#entry";var o=i({__name:`inspect-pdf`,setup(i){let o=e(`inspect`);return(e,i)=>(r(),a(t,{tool:n(o)},null,8,[`tool`]))}});export{o as default};
