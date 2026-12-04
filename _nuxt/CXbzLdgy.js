@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,t}from"./BNffRFst.js";import{F as n,O as r,w as i,y as a}from"#entry";var o=i({__name:`compress-pdf`,setup(i){let o=e(`compress`);return(e,i)=>(r(),a(t,{tool:n(o)},null,8,[`tool`]))}});export{o as default};
