@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,t}from"./DB_qIMW5.js";import{g as n,j as r,w as i,x as a}from"#entry";var o=a({__name:`compress-pdf`,setup(a){let o=e(`compress`);return(e,a)=>(i(),n(t,{tool:r(o)},null,8,[`tool`]))}});export{o as default};
