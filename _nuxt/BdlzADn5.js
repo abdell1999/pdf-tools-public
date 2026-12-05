@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,r as t,t as n}from"./ag190BHD.js";import{C as r,L as i,O as a,g as o,w as s,x as c}from"#entry";var l=s({__name:`extract-pages`,setup(s){let l=t(`extract`);return(t,s)=>(a(),c(o,null,[r(e,{tool:i(l)},null,8,[`tool`]),r(n,{tool:i(l)},null,8,[`tool`])],64))}});export{l as default};
