@@ -1,14 +1,66 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-mNWhM/bgusOV/WK31K5T/90TvJx0aOkqZc/QkIkBYP4='; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><title>ABR PDF Tools · Herramientas PDF privadas · Private PDF tools</title><meta name="description" content="Comprime, une, extrae e inspecciona PDF directamente en tu navegador, sin subir tus documentos. · Compress, merge, extract and inspect PDFs right in your browser, without uploading your documents."><meta property="og:title" content="ABR PDF Tools"><meta property="og:description" content="Comprime, une, extrae e inspecciona PDF directamente en tu navegador, sin subir tus documentos. · Compress, merge, extract and inspect PDFs right in your browser, without uploading your documents."><meta property="og:type" content="website"><meta property="og:url" content="https://pdf.abdell.dev/"><meta property="og:image" content="https://pdf.abdell.dev/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ABR PDF Tools: your PDFs never leave your browser. The text also appears in Spanish."><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://pdf.abdell.dev/"><link rel="alternate" hreflang="es" href="https://pdf.abdell.dev/es/"><link rel="alternate" hreflang="en" href="https://pdf.abdell.dev/en/"><link rel="alternate" hreflang="x-default" href="https://pdf.abdell.dev/"><script>(function(){var s=null;try{s=localStorage.getItem("pdf-tools:locale")}catch(e){}var l=(function resolveLocale(stored, languages) {
-  const supported = ["es", "en"];
-  const pick = (value) => {
-    const prefix = String(value || "").toLowerCase().split("-")[0] || "";
-    return supported.indexOf(prefix) === -1 ? null : prefix;
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-E2NK3GVRb9272+2NyfCxWoYuIHk2JF539GT88jJFYbI='; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><title>ABR PDF Tools · Herramientas PDF privadas · Private PDF tools</title><meta name="description" content="Comprime, une, extrae e inspecciona PDF directamente en tu navegador, sin subir tus documentos. · Compress, merge, extract and inspect PDFs right in your browser, without uploading your documents."><meta property="og:title" content="ABR PDF Tools"><meta property="og:description" content="Comprime, une, extrae e inspecciona PDF directamente en tu navegador, sin subir tus documentos. · Compress, merge, extract and inspect PDFs right in your browser, without uploading your documents."><meta property="og:type" content="website"><meta property="og:url" content="https://pdf.abdell.dev/"><meta property="og:image" content="https://pdf.abdell.dev/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ABR PDF Tools: your PDFs never leave your browser. The text also appears in Spanish."><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://pdf.abdell.dev/"><link rel="alternate" hreflang="es" href="https://pdf.abdell.dev/es/"><link rel="alternate" hreflang="en" href="https://pdf.abdell.dev/en/"><link rel="alternate" hreflang="x-default" href="https://pdf.abdell.dev/"><script>(function(){var k="pdf-tools:locale",b="/",s=null,p=[];try{s=localStorage.getItem(k)}catch(x){s=null}try{var n=navigator;p=n.languages&&n.languages.length?n.languages:[n.language]}catch(x){p=[]}var l=((function(o){return function(saved,preferences){return (function pickLocale(options) {
+  const available = Array.isArray(options.available) ? options.available : [];
+  const fallback = typeof options.fallback === "string" ? options.fallback : "en";
+  const systemValue = typeof options.systemValue === "string" ? options.systemValue : "system";
+  const aliases = options.aliases && typeof options.aliases === "object" ? options.aliases : {};
+  const preferences = Array.isArray(options.preferences) ? options.preferences : [];
+  const norm = (tag) => typeof tag === "string" ? tag.trim().replace(/_/g, "-").toLowerCase() : "";
+  const parse = (tag) => {
+    const n = norm(tag);
+    if (!n) return null;
+    const parts = n.split("-");
+    for (let k = 0; k < parts.length; k++) if (parts[k] === "") return null;
+    const language = parts[0];
+    if (!/^[a-z]{2,3}$/.test(language)) return null;
+    let i = 1;
+    let script;
+    let region;
+    if (parts[i] && /^[a-z]{4}$/.test(parts[i])) script = parts[i++];
+    if (parts[i] && /^(?:[a-z]{2}|\d{3})$/.test(parts[i])) region = parts[i];
+    if (!script && language === "zh") script = region === "tw" || region === "hk" || region === "mo" ? "hant" : "hans";
+    return { language, script };
   };
-  const chosen = pick(stored);
-  if (chosen) return chosen;
-  for (let i = 0; i < languages.length; i++) {
-    const match = pick(languages[i]);
-    if (match) return match;
+  const find = (tag) => {
+    const n = norm(tag);
+    if (!n) return void 0;
+    for (let k = 0; k < available.length; k++) if (norm(available[k]) === n) return available[k];
+    return void 0;
+  };
+  const normAliases = {};
+  const aliasKeys = Object.keys(aliases);
+  for (let k = 0; k < aliasKeys.length; k++) normAliases[norm(aliasKeys[k])] = aliases[aliasKeys[k]];
+  if (norm(options.saved) !== norm(systemValue)) {
+    const saved = find(options.saved);
+    if (saved !== void 0) return saved;
   }
-  return "en";
-})(s,navigator.languages||[navigator.language||'']);location.replace('/'+l+'/')})()</script></head><body><main><h1>ABR PDF Tools</h1><p lang="es">Comprime, une, extrae e inspecciona PDF directamente en tu navegador, sin subir tus documentos.</p><p>Compress, merge, extract and inspect PDFs right in your browser, without uploading your documents.</p><p><a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/en/" hreflang="en" lang="en">English</a></p></main></body></html>
+  for (let p = 0; p < preferences.length; p++) {
+    const pref = preferences[p];
+    const n = norm(pref);
+    if (!n) continue;
+    if (Object.prototype.hasOwnProperty.call(normAliases, n)) {
+      const aliased = find(normAliases[n]);
+      if (aliased !== void 0) return aliased;
+    }
+    const exact = find(pref);
+    if (exact !== void 0) return exact;
+    const parsed = parse(pref);
+    if (!parsed) continue;
+    let base;
+    let variant;
+    for (let k = 0; k < available.length; k++) {
+      const cand = parse(available[k]);
+      if (!cand || cand.language !== parsed.language) continue;
+      if (parsed.script && cand.script && parsed.script !== cand.script) continue;
+      if (norm(available[k]) === parsed.language) {
+        base = available[k];
+        break;
+      }
+      if (variant === void 0) variant = available[k];
+    }
+    if (base !== void 0) return base;
+    if (variant !== void 0) return variant;
+  }
+  const fb = find(fallback);
+  if (fb !== void 0) return fb;
+  return available.length > 0 ? available[0] : fallback;
+})(Object.assign({},o,{saved:saved,preferences:preferences}))}})({"available":["es","en"],"fallback":"en"}))(s,p),d=null;if(d===null||String(l).toLowerCase()!==String(d).toLowerCase())location.replace(b+l+"/")})()</script></head><body><main><h1>ABR PDF Tools</h1><p lang="es">Comprime, une, extrae e inspecciona PDF directamente en tu navegador, sin subir tus documentos.</p><p>Compress, merge, extract and inspect PDFs right in your browser, without uploading your documents.</p><p><a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/en/" hreflang="en" lang="en">English</a></p></main></body></html>
