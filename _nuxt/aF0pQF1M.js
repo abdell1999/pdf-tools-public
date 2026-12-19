@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,r as t,t as n}from"./DUl_6xFe.js";import{A as r,C as i,E as a,T as o,v as s,z as c}from"#entry";var l=a({__name:`merge-pdf`,setup(a){let l=t(`merge`);return(t,a)=>(r(),i(s,null,[o(e,{tool:c(l)},null,8,[`tool`]),o(n,{tool:c(l)},null,8,[`tool`])],64))}});export{l as default};
