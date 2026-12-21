@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,r as t,t as n}from"./FzriMZ01.js";import{B as r,D as i,E as a,j as o,w as s,y as c}from"#entry";var l=i({__name:`compress-pdf`,setup(i){let l=t(`compress`);return(t,i)=>(o(),s(c,null,[a(e,{tool:r(l)},null,8,[`tool`]),a(n,{tool:r(l)},null,8,[`tool`])],64))}});export{l as default};
