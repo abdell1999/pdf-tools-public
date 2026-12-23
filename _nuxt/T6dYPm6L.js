@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,r as t,t as n}from"./hF-0O36I.js";import{A as r,C as i,F as a,G as o,O as s,j as c}from"#entry";var l=c({__name:`bates-numbering`,setup(c){let l=t(`bates`);return(t,c)=>(a(),s(i,null,[r(e,{tool:o(l)},null,8,[`tool`]),r(n,{tool:o(l)},null,8,[`tool`])],64))}});export{l as default};
