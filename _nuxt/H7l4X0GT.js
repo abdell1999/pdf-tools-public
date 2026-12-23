@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,r as t,t as n}from"./DQJGFXix.js";import{A as r,D as i,P as a,S as o,W as s,k as c}from"#entry";var l=r({__name:`inspect-pdf`,setup(r){let l=t(`inspect`);return(t,r)=>(a(),i(o,null,[c(e,{tool:s(l)},null,8,[`tool`]),c(n,{tool:s(l)},null,8,[`tool`])],64))}});export{l as default};
