@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,r as t,t as n}from"./CT5ZNL_R.js";import{A as r,D as i,P as a,S as o,U as s,k as c}from"#entry";var l=r({__name:`fill-pdf`,setup(r){let l=t(`fill`);return(t,r)=>(a(),i(o,null,[c(e,{tool:s(l)},null,8,[`tool`]),c(n,{tool:s(l)},null,8,[`tool`])],64))}});export{l as default};
