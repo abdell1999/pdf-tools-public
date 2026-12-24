@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{n as e,r as t,t as n}from"./DtPSOynq.js";import{I as r,K as i,M as a,j as o,k as s,w as c}from"#entry";var l=a({__name:`merge-pdf`,setup(a){let l=t(`merge`);return(t,a)=>(r(),s(c,null,[o(e,{tool:i(l)},null,8,[`tool`]),o(n,{tool:i(l)},null,8,[`tool`])],64))}});export{l as default};
