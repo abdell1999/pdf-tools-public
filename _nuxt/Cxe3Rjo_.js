@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,r as t,t as n}from"./Bme2_6HN.js";import{E as r,J as i,N as a,P as o,R as s,j as c}from"#entry";var l=o({__name:`crop-margins`,setup(o){let l=t(`crop`);return(t,o)=>(s(),c(r,null,[a(e,{tool:i(l)},null,8,[`tool`]),a(n,{tool:i(l)},null,8,[`tool`])],64))}});export{l as default};
